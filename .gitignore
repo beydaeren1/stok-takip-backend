@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.env
+
+*.sqlite
+*.sqlite3
+*.db
+
+.DS_Store
+
+*.log
+
+.vscode/
+.postman/
